@@ -14,3 +14,7 @@ int main()
     }
     return 0;
 }
+output
+Enter 5 elements: 10 20 30 40 50
+
+Reverse array: 50 40 30 20 10
