@@ -33,3 +33,16 @@ int main() {
 
     return 0;
 }
+output
+Enter an integer: 10
+Enter a float value: 12.5
+Enter a double value: 123.456
+Enter a single character: A
+Enter a string (name): Rahul
+
+--- Output ---
+Integer entered : 10
+Float entered : 12.50
+Double entered : 123.46
+Character entered : A
+String entered : Rahul
