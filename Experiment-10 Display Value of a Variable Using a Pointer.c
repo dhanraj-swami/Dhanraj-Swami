@@ -8,3 +8,6 @@ int main()
     printf("Value using pointer = %d\n", *ptr);
     return 0;
 }
+output
+Value of a = 20
+Value using pointer = 20
