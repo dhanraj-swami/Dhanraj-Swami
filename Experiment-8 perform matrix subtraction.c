@@ -37,3 +37,15 @@ int main()
     }
     return 0;
 }
+output
+Enter first matrix:
+10 20
+30 40
+
+Enter second matrix:
+5 10
+15 20
+
+Subtraction of matrices:
+5 10
+15 20
