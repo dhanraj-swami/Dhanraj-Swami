@@ -18,3 +18,5 @@ int main() {
 
     return 0;
 }
+output
+The value of num is: 10
