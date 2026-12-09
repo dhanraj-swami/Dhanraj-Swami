@@ -16,3 +16,9 @@ int main()
     printf("Size of union = %lu bytes", sizeof(d));
     return 0;
 }
+output
+Enter an integer: 100
+Integer = 100
+Enter a string: Hello
+String = Hello
+Size of union = 20 bytes
