@@ -14,3 +14,7 @@ int main()
     printf("Sum = %d", sum);
     return 0;
 }
+output
+Enter 5 elements: 10 20 30 40 50
+
+Sum = 150
